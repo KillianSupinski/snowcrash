@@ -1,0 +1,14 @@
+# Règle du sujet : aucun binaire dans le repo
+*.wasm
+*.pyc
+*.o
+*.out
+*.ova
+# binaires du projet récupérés depuis la VM (à ne jamais committer)
+**/hiro
+**/raven
+**/snowcrash
+**/da5id
+**/enzo_runner
+**/blacksun
+.DS_Store
